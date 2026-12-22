@@ -6,7 +6,7 @@
 
 The hosted edition runs in JavaScript and processes CSVs locally. To explore offline, download and extract the repository, then open browser/index.html. Keep the two JavaScript files beside it. The Python edition below includes a separate energy scatter plot and annual ranking chart.
 
-**Ammara Sohail** · Python · pandas · SQLite · Streamlit
+**Ammara ** · Python · pandas · SQLite · Streamlit
 
 How did track length vary across decades? Which artists scored above their genre average? This interactive portfolio project extends my MSc Programming for Data Science work with a new dashboard, repeatable data preparation and a consistent ranking method.
 
