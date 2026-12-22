@@ -1,0 +1,241 @@
+artist,song,genre,year,popularity,duration_ms,danceability,energy,speechiness
+Indigo Field,Studio take 1,rock,2015,64,221071,0.751,0.291,0.088
+Sky Bureau,Studio take 2,soul,2016,80,251985,0.495,0.909,0.214
+Peach Orbit,Studio take 3,soul,2017,96,214262,0.471,0.633,0.381
+Glass Harbour,Studio take 4,rock,2018,78,216176,0.324,0.652,0.121
+Peach Orbit,Studio take 5,pop,2019,50,213841,0.353,0.978,0.306
+Sky Bureau,Studio take 6,rock,2020,57,169237,0.634,0.637,0.28
+Indigo Field,Studio take 7,"hip hop, soul",2021,95,272684,0.704,0.271,0.452
+Sky Bureau,Studio take 8,soul,2022,83,202747,0.277,0.818,0.099
+Quiet North,Studio take 9,pop,2023,43,176392,0.755,0.114,0.387
+Indigo Field,Studio take 10,electronic,2024,94,176137,0.601,0.455,0.36
+Alto Lake,Studio take 11,electronic,2015,86,174865,0.392,0.394,0.336
+Mint Tide,Studio take 12,electronic,2016,61,297184,0.307,0.703,0.417
+Echo Vale,Studio take 13,"hip hop, soul",2017,81,256915,0.216,0.71,0.283
+Sky Bureau,Studio take 14,soul,2018,73,223242,0.598,0.043,0.41
+Quiet North,Studio take 15,pop,2019,66,167645,0.226,0.312,0.689
+Mint Tide,Studio take 16,rock,2020,75,276727,0.902,0.358,0.206
+Echo Vale,Studio take 17,"dance, pop",2021,55,138466,0.373,0.873,0.215
+Sunday Lime,Studio take 18,"dance, pop",2022,77,223037,0.419,0.762,0.283
+Solar Echo,Studio take 19,rock,2023,64,267208,0.683,0.197,0.364
+Sunday Lime,Studio take 20,electronic,2024,73,277134,0.78,0.314,0.644
+Mint Tide,Studio take 21,pop,2015,72,262566,0.552,0.339,0.213
+Indigo Field,Studio take 22,"dance, pop",2016,58,162302,0.719,0.141,0.211
+Sky Bureau,Studio take 23,"dance, pop",2017,85,245747,0.238,0.106,0.505
+Solar Echo,Studio take 24,electronic,2018,80,177782,0.534,0.09,0.574
+Glass Harbour,Studio take 25,"dance, pop",2019,37,200205,0.936,0.86,0.581
+Mint Tide,Studio take 26,"hip hop, soul",2020,92,152134,0.633,0.468,0.673
+Peach Orbit,Studio take 27,pop,2021,68,154228,0.946,0.642,0.468
+Indigo Field,Studio take 28,pop,2022,87,166198,0.856,0.829,0.655
+Indigo Field,Studio take 29,pop,2023,72,145761,0.301,0.379,0.429
+Echo Vale,Studio take 30,electronic,2024,89,261837,0.739,0.02,0.094
+Quiet North,Studio take 31,"dance, pop",2015,60,305545,0.684,0.001,0.698
+Sunday Lime,Studio take 32,"hip hop, soul",2016,39,241921,0.876,0.855,0.303
+Sky Bureau,Studio take 33,soul,2017,73,233414,0.222,0.137,0.671
+Quiet North,Studio take 34,"dance, pop",2018,75,297147,0.826,0.443,0.634
+Indigo Field,Studio take 35,electronic,2019,76,293261,0.488,0.602,0.205
+Alto Lake,Studio take 36,"dance, pop",2020,98,147938,0.482,0.716,0.201
+Solar Echo,Studio take 37,pop,2021,68,199808,0.346,0.85,0.089
+Indigo Field,Studio take 38,electronic,2022,39,143340,0.342,0.812,0.439
+Quiet North,Studio take 39,electronic,2023,71,192952,0.875,0.068,0.089
+Glass Harbour,Studio take 40,"hip hop, soul",2024,59,252819,0.718,0.385,0.438
+Sky Bureau,Studio take 41,"dance, pop",2015,94,241325,0.45,0.534,0.687
+Echo Vale,Studio take 42,"dance, pop",2016,88,182896,0.876,0.82,0.354
+Quiet North,Studio take 43,rock,2017,45,186411,0.242,0.03,0.242
+Peach Orbit,Studio take 44,"hip hop, soul",2018,63,240731,0.703,0.739,0.127
+Echo Vale,Studio take 45,"dance, pop",2019,94,159428,0.948,0.876,0.191
+Quiet North,Studio take 46,electronic,2020,79,264787,0.818,0.812,0.157
+Sunday Lime,Studio take 47,rock,2021,79,230396,0.451,0.522,0.686
+Indigo Field,Studio take 48,pop,2022,38,216035,0.853,0.272,0.238
+Sunday Lime,Studio take 49,pop,2023,71,193310,0.899,0.281,0.331
+Alto Lake,Studio take 50,pop,2024,76,290263,0.773,0.077,0.583
+Sunday Lime,Studio take 51,pop,2015,76,292433,0.354,0.539,0.536
+Alto Lake,Studio take 52,"dance, pop",2016,82,169132,0.299,0.863,0.453
+Indigo Field,Studio take 53,pop,2017,44,291881,0.636,0.226,0.667
+Glass Harbour,Studio take 54,electronic,2018,71,267434,0.438,0.511,0.464
+Peach Orbit,Studio take 55,pop,2019,77,230807,0.836,0.165,0.359
+Indigo Field,Studio take 56,"hip hop, soul",2020,78,150391,0.602,0.318,0.536
+Solar Echo,Studio take 57,electronic,2021,66,201965,0.605,0.353,0.504
+Glass Harbour,Studio take 58,soul,2022,63,149066,0.334,0.964,0.319
+Peach Orbit,Studio take 59,electronic,2023,97,183642,0.619,0.952,0.503
+Alto Lake,Studio take 60,"dance, pop",2024,96,278351,0.606,0.697,0.239
+Sunday Lime,Studio take 61,soul,2015,52,194560,0.722,0.654,0.208
+Solar Echo,Studio take 62,"hip hop, soul",2016,57,201634,0.308,0.393,0.114
+Sunday Lime,Studio take 63,pop,2017,51,227306,0.226,0.276,0.199
+Peach Orbit,Studio take 64,"dance, pop",2018,59,157615,0.807,0.817,0.042
+Alto Lake,Studio take 65,"hip hop, soul",2019,80,213708,0.909,0.452,0.199
+Echo Vale,Studio take 66,electronic,2020,49,259251,0.357,0.731,0.212
+Sunday Lime,Studio take 67,rock,2021,76,218369,0.892,0.494,0.308
+Sky Bureau,Studio take 68,rock,2022,71,247189,0.439,0.541,0.592
+Indigo Field,Studio take 69,"hip hop, soul",2023,34,223950,0.248,0.161,0.165
+Quiet North,Studio take 70,electronic,2024,73,233452,0.771,0.003,0.417
+Indigo Field,Studio take 71,soul,2015,44,283541,0.652,0.207,0.474
+Solar Echo,Studio take 72,electronic,2016,80,267098,0.448,0.382,0.414
+Quiet North,Studio take 73,electronic,2017,59,241783,0.339,0.127,0.69
+Indigo Field,Studio take 74,electronic,2018,95,158443,0.375,0.929,0.076
+Alto Lake,Studio take 75,"hip hop, soul",2019,96,187784,0.646,0.868,0.157
+Echo Vale,Studio take 76,"dance, pop",2020,67,173533,0.898,0.04,0.255
+Solar Echo,Studio take 77,"dance, pop",2021,55,165976,0.745,0.557,0.549
+Sunday Lime,Studio take 78,rock,2022,65,174946,0.86,0.336,0.416
+Alto Lake,Studio take 79,rock,2023,74,138281,0.669,0.48,0.635
+Echo Vale,Studio take 80,pop,2024,42,244487,0.344,0.596,0.572
+Glass Harbour,Studio take 81,pop,2015,55,234794,0.215,0.544,0.167
+Sky Bureau,Studio take 82,"hip hop, soul",2016,71,196401,0.387,0.962,0.579
+Sky Bureau,Studio take 83,electronic,2017,63,273446,0.708,0.786,0.378
+Mint Tide,Studio take 84,electronic,2018,71,215532,0.939,0.16,0.094
+Alto Lake,Studio take 85,soul,2019,79,189342,0.336,0.586,0.325
+Quiet North,Studio take 86,electronic,2020,91,283343,0.458,0.05,0.066
+Solar Echo,Studio take 87,rock,2021,69,145538,0.611,0.916,0.257
+Solar Echo,Studio take 88,"dance, pop",2022,75,294596,0.564,0.735,0.418
+Peach Orbit,Studio take 89,electronic,2023,57,165893,0.299,0.99,0.631
+Alto Lake,Studio take 90,"dance, pop",2024,67,164298,0.854,0.718,0.454
+Mint Tide,Studio take 91,soul,2015,97,281909,0.877,0.995,0.409
+Sky Bureau,Studio take 92,"dance, pop",2016,53,306229,0.677,0.11,0.626
+Alto Lake,Studio take 93,electronic,2017,69,177044,0.914,0.088,0.466
+Sunday Lime,Studio take 94,soul,2018,94,200691,0.824,0.321,0.505
+Echo Vale,Studio take 95,soul,2019,67,286810,0.42,0.55,0.127
+Solar Echo,Studio take 96,"hip hop, soul",2020,73,207122,0.705,0.088,0.336
+Quiet North,Studio take 97,pop,2021,61,237883,0.41,0.319,0.49
+Glass Harbour,Studio take 98,pop,2022,53,292391,0.663,0.518,0.151
+Sunday Lime,Studio take 99,electronic,2023,77,186594,0.733,0.811,0.305
+Alto Lake,Studio take 100,electronic,2024,68,158069,0.277,0.547,0.356
+Indigo Field,Studio take 101,"dance, pop",2015,86,194643,0.872,0.448,0.652
+Quiet North,Studio take 102,soul,2016,80,229821,0.553,0.743,0.304
+Quiet North,Studio take 103,electronic,2017,94,249486,0.335,0.728,0.179
+Alto Lake,Studio take 104,"hip hop, soul",2018,72,289912,0.633,0.275,0.656
+Echo Vale,Studio take 105,electronic,2019,66,176158,0.927,0.506,0.063
+Echo Vale,Studio take 106,"hip hop, soul",2020,51,291507,0.908,0.923,0.608
+Mint Tide,Studio take 107,"dance, pop",2021,64,281968,0.378,0.699,0.42
+Sunday Lime,Studio take 108,pop,2022,69,221502,0.294,0.028,0.574
+Alto Lake,Studio take 109,electronic,2023,84,164348,0.327,0.494,0.15
+Mint Tide,Studio take 110,"dance, pop",2024,77,257877,0.766,0.162,0.631
+Quiet North,Studio take 111,electronic,2015,58,283865,0.785,0.434,0.233
+Sunday Lime,Studio take 112,soul,2016,61,283755,0.598,0.97,0.089
+Sunday Lime,Studio take 113,electronic,2017,64,294173,0.413,0.598,0.504
+Echo Vale,Studio take 114,"hip hop, soul",2018,89,272366,0.948,0.483,0.664
+Sunday Lime,Studio take 115,"dance, pop",2019,43,239570,0.513,0.531,0.479
+Glass Harbour,Studio take 116,soul,2020,81,245350,0.419,0.945,0.566
+Echo Vale,Studio take 117,pop,2021,37,240248,0.224,0.442,0.063
+Glass Harbour,Studio take 118,pop,2022,72,207150,0.549,0.261,0.139
+Quiet North,Studio take 119,rock,2023,48,218657,0.798,0.924,0.578
+Indigo Field,Studio take 120,"dance, pop",2024,86,235474,0.608,0.453,0.233
+Mint Tide,Studio take 121,electronic,2015,63,300877,0.928,0.812,0.228
+Echo Vale,Studio take 122,"dance, pop",2016,73,305066,0.238,0.109,0.532
+Indigo Field,Studio take 123,rock,2017,52,299381,0.312,0.779,0.082
+Mint Tide,Studio take 124,"hip hop, soul",2018,61,156068,0.909,0.99,0.194
+Solar Echo,Studio take 125,"dance, pop",2019,68,177429,0.673,0.897,0.201
+Sunday Lime,Studio take 126,rock,2020,50,229288,0.413,0.946,0.178
+Glass Harbour,Studio take 127,pop,2021,39,239892,0.278,0.819,0.661
+Quiet North,Studio take 128,"hip hop, soul",2022,71,167305,0.802,0.488,0.249
+Peach Orbit,Studio take 129,"dance, pop",2023,78,143868,0.749,0.136,0.696
+Peach Orbit,Studio take 130,pop,2024,71,186765,0.589,0.024,0.666
+Quiet North,Studio take 131,"dance, pop",2015,44,165311,0.354,0.973,0.105
+Solar Echo,Studio take 132,"dance, pop",2016,66,232468,0.287,0.626,0.193
+Mint Tide,Studio take 133,"hip hop, soul",2017,70,298659,0.886,0.754,0.094
+Sky Bureau,Studio take 134,"hip hop, soul",2018,58,162434,0.75,0.341,0.04
+Solar Echo,Studio take 135,pop,2019,54,149139,0.236,0.378,0.159
+Mint Tide,Studio take 136,pop,2020,82,181454,0.491,0.773,0.207
+Glass Harbour,Studio take 137,electronic,2021,89,252606,0.469,0.962,0.571
+Mint Tide,Studio take 138,pop,2022,87,161601,0.753,0.531,0.399
+Echo Vale,Studio take 139,rock,2023,55,248465,0.59,0.545,0.377
+Alto Lake,Studio take 140,rock,2024,61,273690,0.849,0.554,0.696
+Echo Vale,Studio take 141,soul,2015,37,285635,0.281,0.37,0.494
+Indigo Field,Studio take 142,pop,2016,53,288135,0.721,0.083,0.494
+Indigo Field,Studio take 143,pop,2017,64,229511,0.779,0.465,0.616
+Sky Bureau,Studio take 144,"dance, pop",2018,80,157913,0.846,0.516,0.138
+Glass Harbour,Studio take 145,"hip hop, soul",2019,79,186393,0.42,0.477,0.126
+Sunday Lime,Studio take 146,"hip hop, soul",2020,43,184010,0.924,0.721,0.36
+Sky Bureau,Studio take 147,electronic,2021,67,187206,0.57,0.54,0.291
+Sunday Lime,Studio take 148,soul,2022,76,234909,0.687,0.231,0.125
+Sunday Lime,Studio take 149,"hip hop, soul",2023,90,277936,0.492,0.581,0.344
+Indigo Field,Studio take 150,"dance, pop",2024,49,149466,0.429,0.571,0.662
+Peach Orbit,Studio take 151,"hip hop, soul",2015,91,257709,0.43,0.045,0.429
+Sunday Lime,Studio take 152,"dance, pop",2016,68,181666,0.888,0.432,0.474
+Mint Tide,Studio take 153,"dance, pop",2017,81,242962,0.87,0.171,0.584
+Quiet North,Studio take 154,"hip hop, soul",2018,49,196687,0.491,0.099,0.268
+Alto Lake,Studio take 155,pop,2019,58,262929,0.599,0.455,0.576
+Indigo Field,Studio take 156,pop,2020,37,207820,0.308,0.339,0.043
+Quiet North,Studio take 157,pop,2021,72,256609,0.529,0.512,0.178
+Mint Tide,Studio take 158,"dance, pop",2022,95,155185,0.888,0.153,0.528
+Echo Vale,Studio take 159,pop,2023,38,273763,0.44,0.696,0.559
+Quiet North,Studio take 160,electronic,2024,75,189049,0.852,0.184,0.681
+Solar Echo,Studio take 161,soul,2015,71,281752,0.343,0.803,0.245
+Quiet North,Studio take 162,"dance, pop",2016,67,218288,0.402,0.232,0.492
+Echo Vale,Studio take 163,soul,2017,68,212247,0.799,0.252,0.412
+Indigo Field,Studio take 164,"hip hop, soul",2018,97,214396,0.335,0.843,0.443
+Quiet North,Studio take 165,"hip hop, soul",2019,51,269197,0.783,0.75,0.192
+Sky Bureau,Studio take 166,"dance, pop",2020,62,150713,0.548,0.98,0.214
+Peach Orbit,Studio take 167,pop,2021,63,270046,0.586,0.552,0.374
+Mint Tide,Studio take 168,soul,2022,86,204641,0.706,0.991,0.108
+Echo Vale,Studio take 169,soul,2023,56,136477,0.311,0.812,0.534
+Peach Orbit,Studio take 170,"hip hop, soul",2024,50,230600,0.753,0.553,0.69
+Quiet North,Studio take 171,soul,2015,73,242506,0.421,0.216,0.285
+Sky Bureau,Studio take 172,pop,2016,92,157040,0.443,0.45,0.679
+Sky Bureau,Studio take 173,rock,2017,81,146737,0.664,0.884,0.276
+Alto Lake,Studio take 174,"hip hop, soul",2018,90,220684,0.736,0.701,0.309
+Quiet North,Studio take 175,electronic,2019,91,197002,0.59,0.257,0.087
+Solar Echo,Studio take 176,rock,2020,81,142820,0.86,0.307,0.394
+Peach Orbit,Studio take 177,electronic,2021,57,152903,0.567,0.224,0.665
+Quiet North,Studio take 178,soul,2022,67,179673,0.604,0.651,0.099
+Mint Tide,Studio take 179,rock,2023,79,188146,0.279,0.044,0.485
+Quiet North,Studio take 180,soul,2024,56,264703,0.942,0.607,0.15
+Sunday Lime,Studio take 181,pop,2015,96,283251,0.291,0.479,0.395
+Sunday Lime,Studio take 182,"dance, pop",2016,89,155826,0.214,0.485,0.09
+Echo Vale,Studio take 183,"hip hop, soul",2017,94,185250,0.843,0.629,0.419
+Echo Vale,Studio take 184,pop,2018,56,194405,0.577,0.196,0.064
+Indigo Field,Studio take 185,pop,2019,41,205739,0.7,0.981,0.132
+Quiet North,Studio take 186,"hip hop, soul",2020,42,175669,0.428,0.072,0.121
+Peach Orbit,Studio take 187,electronic,2021,75,175913,0.22,0.454,0.684
+Peach Orbit,Studio take 188,"hip hop, soul",2022,80,220965,0.661,0.018,0.3
+Indigo Field,Studio take 189,electronic,2023,60,201014,0.64,0.338,0.594
+Echo Vale,Studio take 190,soul,2024,81,263569,0.837,0.307,0.373
+Mint Tide,Studio take 191,pop,2015,58,151323,0.681,0.095,0.239
+Glass Harbour,Studio take 192,rock,2016,56,274824,0.306,0.726,0.139
+Sky Bureau,Studio take 193,pop,2017,59,249594,0.325,0.327,0.465
+Sunday Lime,Studio take 194,soul,2018,61,242844,0.943,0.159,0.528
+Echo Vale,Studio take 195,soul,2019,70,207663,0.746,0.695,0.365
+Sky Bureau,Studio take 196,electronic,2020,54,236686,0.68,0.372,0.137
+Quiet North,Studio take 197,rock,2021,93,276705,0.267,0.599,0.547
+Echo Vale,Studio take 198,soul,2022,91,191496,0.56,0.934,0.654
+Quiet North,Studio take 199,rock,2023,46,256029,0.229,0.045,0.576
+Sky Bureau,Studio take 200,pop,2024,58,280562,0.84,0.239,0.609
+Peach Orbit,Studio take 201,"dance, pop",2015,70,155143,0.484,0.397,0.404
+Mint Tide,Studio take 202,pop,2016,62,174529,0.235,0.667,0.428
+Sky Bureau,Studio take 203,soul,2017,72,266247,0.581,0.371,0.541
+Sky Bureau,Studio take 204,soul,2018,62,205702,0.87,0.442,0.29
+Peach Orbit,Studio take 205,pop,2019,86,257736,0.238,0.714,0.572
+Mint Tide,Studio take 206,pop,2020,90,207018,0.727,0.75,0.507
+Indigo Field,Studio take 207,electronic,2021,83,167000,0.788,0.561,0.548
+Mint Tide,Studio take 208,soul,2022,72,232375,0.633,0.423,0.478
+Quiet North,Studio take 209,pop,2023,69,237743,0.765,0.688,0.477
+Quiet North,Studio take 210,electronic,2024,54,176517,0.781,0.117,0.046
+Indigo Field,Studio take 211,"dance, pop",2015,54,157295,0.386,0.515,0.042
+Sky Bureau,Studio take 212,"hip hop, soul",2016,65,276699,0.79,0.656,0.341
+Solar Echo,Studio take 213,"dance, pop",2017,92,258016,0.53,0.111,0.688
+Alto Lake,Studio take 214,"dance, pop",2018,49,232978,0.252,0.114,0.666
+Peach Orbit,Studio take 215,rock,2019,76,227347,0.537,0.467,0.483
+Mint Tide,Studio take 216,"dance, pop",2020,58,267935,0.761,0.509,0.515
+Quiet North,Studio take 217,soul,2021,70,245071,0.37,0.282,0.046
+Indigo Field,Studio take 218,soul,2022,64,193148,0.212,0.808,0.323
+Alto Lake,Studio take 219,soul,2023,72,263409,0.386,0.632,0.221
+Peach Orbit,Studio take 220,electronic,2024,51,265910,0.393,0.713,0.215
+Glass Harbour,Studio take 221,"dance, pop",2015,78,303929,0.893,0.856,0.543
+Mint Tide,Studio take 222,electronic,2016,85,229184,0.93,0.221,0.579
+Quiet North,Studio take 223,soul,2017,45,189944,0.679,0.078,0.602
+Glass Harbour,Studio take 224,"dance, pop",2018,53,239298,0.282,0.778,0.158
+Glass Harbour,Studio take 225,pop,2019,58,174251,0.895,0.554,0.558
+Sky Bureau,Studio take 226,"dance, pop",2020,97,185763,0.389,0.02,0.536
+Glass Harbour,Studio take 227,electronic,2021,81,279204,0.213,0.703,0.182
+Glass Harbour,Studio take 228,"dance, pop",2022,57,150191,0.427,0.362,0.224
+Mint Tide,Studio take 229,"dance, pop",2023,84,179272,0.275,0.248,0.608
+Mint Tide,Studio take 230,soul,2024,57,213046,0.838,0.916,0.42
+Sunday Lime,Studio take 231,pop,2015,64,288121,0.588,0.066,0.235
+Indigo Field,Studio take 232,soul,2016,49,209985,0.746,0.865,0.449
+Glass Harbour,Studio take 233,"hip hop, soul",2017,37,242337,0.453,0.292,0.156
+Solar Echo,Studio take 234,"hip hop, soul",2018,67,288685,0.299,0.892,0.306
+Glass Harbour,Studio take 235,electronic,2019,44,185103,0.857,0.837,0.078
+Alto Lake,Studio take 236,"dance, pop",2020,55,254956,0.633,0.721,0.091
+Quiet North,Studio take 237,pop,2021,45,243080,0.519,0.231,0.428
+Alto Lake,Studio take 238,electronic,2022,83,265065,0.305,0.255,0.624
+Sky Bureau,Studio take 239,soul,2023,72,171627,0.734,0.18,0.456
+Echo Vale,Studio take 240,electronic,2024,46,171028,0.701,0.058,0.526

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="260" viewBox="0 0 940 260">
+<rect width="940" height="260" rx="20" fill="#102440"/>
+<g font-family="Arial,sans-serif" fill="white">
+<text x="36" y="42" font-size="15" letter-spacing="3" fill="#88edd5">TRACK NOTES   /   SPOTIFY SAMPLE</text>
+<text x="36" y="85" font-size="30" font-weight="bold">Mean track length by decade</text>
+<g font-size="19"><text x="36" y="137">2000–2009</text><text x="36" y="187">2010–2019</text>
+<rect x="165" y="116" width="526" height="24" rx="5" fill="#72dfc8"/>
+<rect x="165" y="166" width="480" height="24" rx="5" fill="#a6b5ff"/>
+<text x="710" y="136">239 s · 906 tracks</text><text x="664" y="186">218 s · 993 tracks</text></g>
+<text x="36" y="232" font-size="15" fill="#c7d6e9">All genres, no study filters. Bars start at zero. Duration rounded to the nearest second.</text>
+</g></svg>
